@@ -1,0 +1,6 @@
+kondisi,ditemukan,galat_rerata,galat_maks,iou_rerata
+normal,12,2.812,3.503,0.99
+gelap,12,2.865,3.417,0.989
+terang,12,2.644,3.58,0.992
+kontras_rendah,12,2.729,3.195,0.989
+bayangan,12,2.672,6.904,0.99

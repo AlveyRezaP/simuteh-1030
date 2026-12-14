@@ -1,0 +1,5 @@
+Keputusan,Dipakai?,Metode dan parameter,Bukti
+Luruskan perspektif nampan,"ya, bila foto memuat tepi nampan",cari_nampan + homografi 4 titik ke 640 x 480,galat sudut rerata 2.7 px; IoU daun 0.990; bayangan diperbaiki cadangan saturasi 12/12 (TUGAS 2.3)
+Samakan orientasi daun,"ya, untuk fitur yang peka arah (HOG)",normalisasi_orientasi (momen orde dua) ke 512 x 256,sisa sudut maks 0.118 derajat; jarak HOG stabil (Langkah 3.2)
+Seragamkan ukuran,ya,praproses lebar 640 px; potongan daun ukuran tetap,persen bercak tidak bergantung jarak; luas mm2 butuh acuan ukuran
+Jajarkan foto berkala,"ya, dengan pola acuan dan syarat mutu","SIFT + uji rasio 0,75 + RANSAC 5 px; syarat ketat TUGAS 4.4 inlier >= 183 dan rasio inlier >= 0.000, selebihnya foto diulang",berhasil 100% dengan pola acuan; bercak baru terdeteksi pada Langkah 5.1
